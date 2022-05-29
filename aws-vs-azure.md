@@ -9,3 +9,6 @@
 ![2020 Market Share](https://www.channele2e.com/wp-content/uploads/2020/08/CIS_Q220.jpg)
 
 ![2021 Market Share](https://techcrunch.com/wp-content/uploads/2021/08/CIS-Q221.jpg)
+
+![2021 Market Share](https://www.visualcapitalist.com/wp-content/uploads/2019/07/aws-size.jpg)
+![2021 Market Share](https://www.visualcapitalist.com/wp-content/uploads/2019/07/amazon-dominance-of-cloud-aws.png)
